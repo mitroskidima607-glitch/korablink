@@ -1,0 +1,2 @@
+# korablink
+wegw3rgawervaklsrh jbgvowiserbgujiklcahwerighbaipWERBGPsdip[vbASEDFIPGVB
